@@ -1,11 +1,9 @@
 package edu.tcu.cs.hogwartsartifactsonline.wizard.dto;
 
-public record WizardDto( Integer Id,
+import jakarta.validation.constraints.NotEmpty;
 
-                         String name,
-
-                         Integer numberOfArtifacts) {
-
-
+public record WizardDto(Integer id,
+                        @NotEmpty(message = "name is required.")
+                        String name,
+                        Integer numberOfArtifacts) {
 }
-
